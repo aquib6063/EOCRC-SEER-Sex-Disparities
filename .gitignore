@@ -1,0 +1,9 @@
+# SEER data may not be redistributed (SEER data agreement)
+*.csv
+*.xlsx
+*.txt
+!requirements.txt
+outputs*/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,10 @@
+# Python packages (tested versions are written to <outdir>/session_info.txt on each run)
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+statsmodels>=0.13
+scikit-learn>=1.1
+lifelines>=0.27
+matplotlib>=3.6
+openpyxl>=3.0
+# R (>= 4.0) with the 'survival' package is also required for the Fine-Gray model
